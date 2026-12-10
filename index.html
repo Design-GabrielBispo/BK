@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#090504">
+    <title>BK Bispo Dev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="assets/bk.png">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+<body>
+  <div class="grain"></div>
+  <div class="loader" id="loader">
+    <div class="loader-logo">BK<span>®</span>
+    </div>
+    <div class="loadbar"><i></i></div>
+    <small>PREPARANDO A CHAPA...</small></div>
+<header class="topbar"><a class="bk-logo" href="#home" aria-label="Burger King">
+  <span>BURGER</span><b>KING</b></a><nav id="nav">
+    <a class="active" href="#home">Início</a><a href="#menu">Cardápio</a><a href="#builder">Monte seu Burger</a><a href="#offers">Promoções</a><a href="#footer">Sobre</a></nav><div class="tools"><button class="icon-btn" aria-label="Buscar" id="searchBtn">⌕</button><button class="icon-btn user-icon" aria-label="Perfil">♙</button><button class="bag" id="openCart">♧ <span id="cartCount">0</span></button><button class="hamb" id="hamb"><i></i><i></i></button></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-bg">
+</div>
+<div class="fire-ring ring-a">
+</div>
+<div class="fire-ring ring-b">
+</div>
+<div class="embers" id="embers">
+</div>
+<div class="hero-copy">
+  <div class="kicker">
+    <span class="crown">♛</span> O VERDADEIRO SABOR DA GRELHA</div>
+    <h1>WHOPPER<span>®</span><em>EXTREME</em></h1>
+    <p>Mais carne, mais sabor, mais <b>Burger King!</b>
+      <br>Experimente o sabor que vai além do simples.</p>
+      <a href="#menu" class="cta red-cta">PEÇA AGORA <span>↗</span>
+      </a>
+      <div class="hero-proof"><span></span> GRELHADO NO FOGO. SEM ATALHOS.</div>
+    </div>
+    
+    <div class="hero-food" id="heroFood"><div class="crown-glow">♛</div>
+    <img src="assets/burger-isolated.png" alt="Hambúrguer duplo com queijo derretido, sem fundo" class="hero-burger">
+    <div class="float-chip chip-fire">🔥 NA CHAMA</div>
+    <div class="float-chip chip-fresh">100% ATITUDE</div>
+  </div>
+  <div class="hero-bottom"><span>01 / 04</span>
+    <div class="slider-dots"><i class="selected"></i><i></i><i></i><i></i></div>
+    <a href="#categories">ROLE PARA EXPLORAR <b>↓</b></a></div></section>
+<section class="categories" id="categories">
+  <a href="#menu" class="category active"><span>🍔</span> HAMBÚRGUERES <b>↗</b></a>
+  <a href="#menu" class="category"><span>🍟</span> ACOMPANHAMENTOS <b>↗</b></a>
+  <a href="#menu" class="category"><span>🥤</span> BEBIDAS <b>↗</b></a>
+  <a href="#offers" class="category"><span>♛</span> OFERTAS <b>↗</b></a>
+  <a href="#offers" class="category"><span>🔥</span> NOVIDADES <b>↗</b></a></section>
+<div class="marquee">
+  <div>FLAME GRILLED <b>✦</b> SEM FRESCURA <b>✦</b> SABOR DE VERDADE <b>✦</b> FLAME GRILLED <b>✦</b> SEM FRESCURA <b>✦</b> SABOR DE VERDADE <b>✦</b>
+  </div>
+</div>
+
+<section class="menu-section section" id="menu">
+  <div class="section-head"><div>
+    <p class="eyebrow">ESCOLHA SEU PRÓXIMO ATAQUE DE FOME</p>
+    <h2>OS MAIS <em>PEDIDOS.</em></h2>
+  </div>
+  <div class="menu-controls">
+    <button id="prevProducts">←</button>
+    <button id="nextProducts">→</button>
+  </div></div><div class="filters">
+    <button class="filter active" data-filter="all">TODOS</button>
+    <button class="filter" data-filter="burger">BURGERS</button>
+    <button class="filter" data-filter="side">ACOMPANHAMENTOS</button>
+    <button class="filter" data-filter="drink">BEBIDAS</button>
+  </div>
+  <div class="product-track" id="productTrack">
+    <article class="product-card" data-kind="burger"><div class="product-photo burger-photo">
+      <span class="tag">FAVORITO DA GALERA</span>
+      <img src="assets/burger-isolated.png" alt="Burger duplo com queijo">
+      <span class="photo-number">01</span>
+    </div>
+    <div class="product-meta">
+      <div>
+        <small>BURGERS • CLÁSSICO</small>
+        <h3>WHOPPER EXTREME</h3>
+        <p>Carne na chama, queijo derretido e atitude.</p>
+      </div>
+      <div class="product-buy">
+        <strong>R$ 34,90</strong>
+        <button class="add" data-name="Whopper Extreme" data-price="34.90">+</button>
+      </div>
+    </div>
+  </article>
+  <article class="product-card" data-kind="side">
+    <div class="product-photo fries-photo">
+      <span class="tag">CROCÂNCIA MÁXIMA</span>
+      <img src="assets/fries-real.jpg" alt="Batatas fritas douradas Burger King">
+      <span class="photo-number">02</span>
+    </div>
+    <div class="product-meta">
+      <div>
+        <small>ACOMPANHAMENTOS</small>
+        <h3>BATATA KING</h3>
+        <p>Dourada por fora. Perfeita por dentro.</p>
+      </div>
+      <div class="product-buy">
+        <strong>R$ 14,90</strong>
+        <button class="add" data-name="Batata King" data-price="14.90">+</button>
+      </div>
+    </div>
+  </article>
+  <article class="product-card" data-kind="drink">
+    <div class="product-photo cola-photo">
+      <span class="tag">GELADA NO PONTO</span>
+      <img src="assets/cola-real.jpg" alt="Refrigerante com gelo">
+      <span class="photo-number">03</span></div><div class="product-meta">
+        <div>
+          <small>BEBIDAS</small>
+          <h3>COLA ICE</h3>
+          <p>Gelo, borbulhas e refrescância.</p>
+        </div>
+        <div class="product-buy">
+          <strong>R$ 9,90</strong>
+          <button class="add" data-name="Cola Ice" data-price="9.90">+</button>
+        </div>
+      </div>
+    </article>
+    <article class="product-card" data-kind="burger">
+      <div class="product-photo burger-photo alt">
+        <span class="tag">PRA IR COM TUDO</span>
+        <img src="assets/burger-isolated.png" alt="Hambúrguer com queijo">
+        <span class="photo-number">04</span>
+      </div>
+      <div class="product-meta">
+        <div>
+          <small>BURGERS • DUPLO</small>
+          <h3>DOUBLE FIRE</h3>
+          <p>Duas carnes. Dobro de personalidade.</p>
+        </div>
+        <div class="product-buy">
+          <strong>R$ 39,90</strong>
+          <button class="add" data-name="Double Fire" data-price="39.90">+</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="feature" id="offers">
+  <div class="feature-image">
+    <img src="assets/fries-real.jpg" alt="Batatas fritas crocantes">
+    <div class="feature-stamp">KING<br>SIZE</div>
+  </div>
+  <div class="feature-copy">
+    <p class="eyebrow">O COMBO QUE CHEGA JUNTO</p>
+    <h2>BATATA.<br>BURGER.<br><em>REFRI.</em></h2>
+    <p>O trio que transforma qualquer pausa em um momento épico. Escolha seus favoritos e monte seu combo.</p>
+    <a href="#menu" class="cta yellow-cta">QUERO MEU COMBO <span>↗</span></a><div class="feature-index">BK / COMBO 002</div>
+  </div>
+  <div class="feature-drink">
+    <img src="assets/cola-real.jpg" alt="Bebida gelada">
+    <span>ICE COLD<br>EXPERIENCE</span>
+  </div>
+</section>
+<section class="builder-section section" id="builder">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">VOCÊ NO COMANDO</p>
+      <h2>MONTE SEU <em>BURGER.</em></h2>
+    </div>
+    <p class="head-note">Adicione quantas camadas quiser: mais pães, carnes, queijos e extras. Sua criação, sem limites!</p>
+  </div>
+<div class="interactive-builder">
+  <div class="builder-stage">
+    <div class="stage-topline"><span>
+      <i></i> MONTAGEM AO VIVO</span>
+      <b id="ingredientCount">0 INGREDIENTES</b>
+    </div>
+    <div class="assembly-area" id="assemblyArea">
+      <div class="assembly-glow"></div>
+      <div class="assembly-stack" id="assemblyStack">
+        <div class="assembly-empty"><span>🍔</span>
+          <b>SUA CRIAÇÃO COMEÇA AQUI</b>
+          <small>Escolha os ingredientes ao lado</small>
+        </div>
+      </div>
+      <div class="stage-shadow">
+      </div>
+    </div>
+    <div class="builder-stage-footer">
+      <span>SEU BURGER. SUAS REGRAS.</span>
+      <button id="resetBurger" type="button">↺ RECOMEÇAR</button>
+    </div>
+  </div>
+  <div class="builder-options-panel">
+    <p class="option-kicker">01 / MONTE SEM LIMITES</p>
+    <h3>O QUE VAI<br>NESSE MONSTRO?</h3>
+    <div class="ingredient-tabs">
+      <button class="ingredient-tab active" data-group="all">TODOS</button>
+      <button class="ingredient-tab" data-group="bread">PÃES</button>
+      <button class="ingredient-tab" data-group="protein">CARNES</button>
+      <button class="ingredient-tab" data-group="fresh">FRESCOS</button>
+      <button class="ingredient-tab" data-group="extras">EXTRAS</button>
+    </div>
+    <div class="ingredient-grid" id="ingredientGrid">
+      <div class="ingredient-choice" data-id="bottom" data-group="bread" data-name="Pão inferior" data-price="2.00">
+        <img class="ingredient-thumb" src="assets/bottom-bun.png" alt="Pão inferior"/>
+        <b>Pão inferior</b>
+        <small>Base tostada</small>
+        <strong>+ R$ 2.00</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span><button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="patty" data-group="protein" data-name="Hambúrguer bovino" data-price="9.00">
+        <img class="ingredient-thumb" src="assets/beef-patty-1.png" alt="Hambúrguer bovino"/>
+        <b>Hambúrguer bovino</b>
+        <small>Grelhado na chama</small>
+        <strong>+ R$ 9.00</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button><span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="cheese" data-group="extras" data-name="Cheddar" data-price="3.00">
+        <img class="ingredient-thumb" src="assets/cheddar.png" alt="Cheddar"/><b>Cheddar</b>
+        <small>Fatia cremosa</small>
+        <strong>+ R$ 3.00</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button><span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="lettuce" data-group="fresh" data-name="Alface" data-price="1.50">
+        <img class="ingredient-thumb" src="assets/lettuce.png" alt="Alface"/>
+        <b>Alface</b>
+        <small>Folhas crocantes</small>
+        <strong>+ R$ 1.50</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="tomato" data-group="fresh" data-name="Tomate" data-price="1.50">
+        <img class="ingredient-thumb" src="assets/tomato.png" alt="Tomate"/>
+        <b>Tomate</b>
+        <small>Fatia fresca</small>
+        <strong>+ R$ 1.50</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="onion" data-group="fresh" data-name="Cebola" data-price="1.00">
+        <img class="ingredient-thumb" src="assets/onion.png" alt="Cebola"/>
+        <b>Cebola</b>
+        <small>Anéis suaves</small>
+        <strong>+ R$ 1.00</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="bacon" data-group="extras" data-name="Bacon" data-price="5.00">
+        <img class="ingredient-thumb" src="assets/bacon.png" alt="Bacon"/>
+        <b>Bacon</b>
+        <small>Defumado e crocante</small>
+        <strong>+ R$ 5.00</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="pickle" data-group="fresh" data-name="Picles" data-price="1.50">
+        <img class="ingredient-thumb" src="assets/pickle.png" alt="Picles"/>
+        <b>Picles</b>
+        <small>Agridoce</small>
+        <strong>+ R$ 1.50</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+      <div class="ingredient-choice" data-id="top" data-group="bread" data-name="Pão com gergelim" data-price="2.00">
+        <img class="ingredient-thumb" src="assets/top-bun.png" alt="Pão com gergelim"/>
+        <b>Pão com gergelim</b>
+        <small>Finalização tostada</small>
+        <strong>+ R$ 2.00</strong>
+        <div class="quantity-control">
+          <button type="button" class="qty-minus" aria-label="Remover uma unidade">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus" aria-label="Adicionar uma unidade">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="builder-summary">
+      <div>
+        <span id="builderSummaryText">0 ingredientes selecionados</span>
+        <strong id="builderPrice">R$ 0,00</strong>
+      </div>
+      <button class="cta red-cta full" id="addCustom" disabled>ADICIONAR À SACOLA <span>↗</span></button>
+    </div>
+  </div>
+</div>
+</section>
+<section class="big-cta">
+  <div class="big-cta-glow">
+  </div>
+  <p class="eyebrow">A FOME NÃO ESPERA</p>
+  <h2>ACENDA SUA<br>
+    <em>VONTADE.</em>
+  </h2>
+  <a class="cta dark-cta" href="#menu">EXPLORE O CARDÁPIO <span>↗</span>
+  </a>
+  <div class="flying-fries">✦ ✦ ✦</div>
+</section>
+</main>
+<footer id="footer">
+  <a class="bk-logo" href="#home">
+    <span>BURGER</span>
+    <b>KING</b>
+  </a>
+  <p>PROJETO CONCEITUAL INDEPENDENTE • DESENVOLVIDO POR <b>BISPO DEV</b>
+  </p>
+  <a href="#home">VOLTAR AO TOPO ↑</a>
+</footer>
+<div class="overlay" id="overlay">
+
+</div><aside class="cart" id="cart">
+  <div class="cart-head">
+    <div>
+    <small>SUA ESCOLHA</small>
+    <h3>SACOLA<span>.</span>
+    </h3>
+  </div>
+  <button id="closeCart">×</button>
+</div>
+<div class="cart-list" id="cartList">
+  <p class="empty">Sua sacola está vazia. Bora resolver isso? 🍔</p>
+</div>
+<div class="cart-foot">
+  <div>
+    <span>SUBTOTAL</span>
+    <b id="cartTotal">R$ 0,00</b>
+  </div>
+  <button class="cta red-cta full" id="checkout">FINALIZAR PEDIDO ↗</button>
+  <small>DEMONSTRAÇÃO — NÃO ENVIA PEDIDOS REAIS.</small>
+</div>
+</aside>
+<div class="toast" id="toast">Adicionado à sacola!</div>
+<script src="script.js">
+</script>
+</body>
+</html>
