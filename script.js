@@ -47,7 +47,7 @@ if(ingredientGrid){
    const info=catalog[item.id],layer=document.createElement('div');
    layer.className='ingredient-layer layer-'+info.layer;
    layer.style.zIndex=String(index+1);
-   const img=document.createElement('img');img.src='assets/'+info.image;img.alt=info.name;img.draggable=false;
+   const img=document.createElement('img');img.src=''+info.image;img.alt=info.name;img.draggable=false;
    layer.appendChild(img);layer.setAttribute('aria-label',info.name);
    if(item.uid!==newUid)layer.classList.add('settled');
    stack.appendChild(layer);
